@@ -1,0 +1,30 @@
+# Entorno virtual
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Configuración y secretos (API keys)
+config.json
+
+# Carpetas de trabajo temporal y jobs de la web
+jobs/
+trabajo_*/
+test_job_*/
+*.tmp
+
+# Archivos de log
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Archivos Excel generados de prueba (descomentar si no se quieren trackear)
+# Tracking_*.xlsx

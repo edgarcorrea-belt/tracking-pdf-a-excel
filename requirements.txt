@@ -1,0 +1,7 @@
+pillow
+numpy
+scipy
+openpyxl
+flask
+google-genai
+anthropic

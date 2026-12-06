@@ -1,0 +1,164 @@
+{
+  "tab": "Errores genéricos",
+  "section": "Errores genéricos",
+  "owner": "Edgar Correa",
+  "title": "Errores genéricos — event catalog (PeYa Wallet — República Dominicana)",
+  "screens": [
+    {
+      "card": 1,
+      "title": "Esto está tardando más de lo esperado",
+      "screenName": "timeout_error",
+      "screenType": "error_screen",
+      "subsection": "Errores",
+      "kind": "load",
+      "priority": "High",
+      "description": "Error por demora: no se pudo completar la solicitud; pide intentar de nuevo en unos segundos.",
+      "buttons": [
+        {
+          "buttonName": "retry",
+          "x": 0.84,
+          "y": 0.847,
+          "priority": "High",
+          "description": "Vuelve a intentar la verificación ('Reintentar verificación')."
+        },
+        {
+          "buttonName": "back_to_start",
+          "x": 0.7,
+          "y": 0.922,
+          "priority": "Low",
+          "description": "Vuelve a la Home ('Volver al inicio')."
+        }
+      ]
+    },
+    {
+      "card": 2,
+      "title": "No tienes internet",
+      "screenName": "no_connection_error",
+      "screenType": "error_screen",
+      "subsection": "Errores",
+      "kind": "load",
+      "priority": "High",
+      "description": "Error de conexión: pide revisar la conexión a internet y volver a intentar.",
+      "buttons": [
+        {
+          "buttonName": "retry",
+          "x": 0.84,
+          "y": 0.847,
+          "priority": "High",
+          "description": "Vuelve a intentar ('Reintentar')."
+        },
+        {
+          "buttonName": "back_to_start",
+          "x": 0.7,
+          "y": 0.922,
+          "priority": "Low",
+          "description": "Vuelve a la Home ('Volver al inicio')."
+        }
+      ]
+    },
+    {
+      "card": 3,
+      "title": "Tuvimos un problema y lo estamos solucionando",
+      "screenName": "service_unavailable_error",
+      "screenType": "error_screen",
+      "subsection": "Errores",
+      "kind": "load",
+      "priority": "High",
+      "description": "Error de servicio: pide volver a intentar en unos minutos.",
+      "buttons": [
+        {
+          "buttonName": "retry",
+          "x": 0.84,
+          "y": 0.847,
+          "priority": "High",
+          "description": "Vuelve a intentar ('Reintentar')."
+        },
+        {
+          "buttonName": "back_to_start",
+          "x": 0.7,
+          "y": 0.922,
+          "priority": "Low",
+          "description": "Vuelve a la Home ('Volver al inicio')."
+        }
+      ]
+    },
+    {
+      "card": 4,
+      "title": "Algo salió mal",
+      "screenName": "generic_error",
+      "screenType": "error_screen",
+      "subsection": "Errores",
+      "kind": "load",
+      "priority": "High",
+      "description": "Error genérico: pide volver a intentarlo.",
+      "buttons": [
+        {
+          "buttonName": "retry",
+          "x": 0.84,
+          "y": 0.847,
+          "priority": "High",
+          "description": "Vuelve a intentar ('Reintentar')."
+        },
+        {
+          "buttonName": "back_to_start",
+          "x": 0.7,
+          "y": 0.922,
+          "priority": "Low",
+          "description": "Vuelve a la Home ('Volver al inicio')."
+        }
+      ]
+    },
+    {
+      "card": 5,
+      "title": "No pudimos validar tu identidad",
+      "screenName": "identity_validation_error",
+      "screenType": "error_screen",
+      "subsection": "Errores",
+      "kind": "load",
+      "priority": "High",
+      "description": "Error de validación de identidad: invita a reintentar o a escribir a ayuda.",
+      "buttons": [
+        {
+          "buttonName": "go_to_help",
+          "x": 0.84,
+          "y": 0.842,
+          "priority": "Medium",
+          "description": "Abre Ayuda ('Ir a ayuda')."
+        },
+        {
+          "buttonName": "back_to_start",
+          "x": 0.7,
+          "y": 0.927,
+          "priority": "Low",
+          "description": "Vuelve a la Home ('Volver al inicio')."
+        }
+      ]
+    },
+    {
+      "card": 6,
+      "title": "No pudimos crear tu Wallet",
+      "screenName": "account_creation_error",
+      "screenType": "error_screen",
+      "subsection": "Errores",
+      "kind": "load",
+      "priority": "High",
+      "description": "Error al crear la Wallet: invita a escribir a ayuda.",
+      "buttons": [
+        {
+          "buttonName": "go_to_help",
+          "x": 0.84,
+          "y": 0.832,
+          "priority": "Medium",
+          "description": "Abre Ayuda ('Ir a ayuda')."
+        },
+        {
+          "buttonName": "back_to_start",
+          "x": 0.7,
+          "y": 0.917,
+          "priority": "Low",
+          "description": "Vuelve a la Home ('Volver al inicio')."
+        }
+      ]
+    }
+  ]
+}

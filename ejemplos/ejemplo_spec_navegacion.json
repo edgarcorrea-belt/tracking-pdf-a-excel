@@ -1,0 +1,214 @@
+{
+  "tab": "Navegación",
+  "section": "Navegación",
+  "owner": "Edgar Correa",
+  "title": "Navegación — event catalog (PeYa Wallet — República Dominicana)",
+  "screens": [
+    {
+      "card": 1,
+      "title": "Splash",
+      "screenName": "app_splash",
+      "screenType": "splash_screen",
+      "subsection": "Inicio",
+      "kind": "load",
+      "priority": "Medium",
+      "description": "Splash de la app (logo de PeYa Wallet) al abrir.",
+      "buttons": []
+    },
+    {
+      "card": 2,
+      "title": "Home — puntos de navegación",
+      "screenName": "wallet_home",
+      "screenType": "home_screen",
+      "subsection": "Home",
+      "kind": "load",
+      "priority": "High",
+      "description": "Home de la Wallet con los accesos de navegación: perfil (Hola, María), Ver todos (Movimientos) y la barra inferior (Home / Menú).",
+      "buttons": [
+        {
+          "buttonName": "profile",
+          "x": 0.116,
+          "y": 0.102,
+          "description": "Abre el perfil del usuario ('Hola, María').",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "view_all_movements",
+          "x": 0.828,
+          "y": 0.401,
+          "description": "Abre el listado completo de movimientos ('Ver todos').",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "av_tab_home",
+          "x": 0.418,
+          "y": 0.923,
+          "description": "Tab Home de la barra de navegación.",
+          "priority": "Low"
+        },
+        {
+          "buttonName": "av_tab_menu",
+          "x": 0.581,
+          "y": 0.923,
+          "description": "Tab Menú de la barra de navegación (abre el menú principal).",
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "card": 3,
+      "title": "Perfil",
+      "screenName": "profile",
+      "screenType": "menu_screen",
+      "subsection": "Perfil",
+      "kind": "load",
+      "priority": "Medium",
+      "description": "Perfil del usuario con accesos a Información personal, Datos de la cuenta, Seguridad e Información legal.",
+      "buttons": [
+        {
+          "buttonName": "back",
+          "x": 0.116,
+          "y": 0.094,
+          "description": "Vuelve a la Home.",
+          "priority": "Low"
+        },
+        {
+          "buttonName": "personal_info",
+          "x": 0.885,
+          "y": 0.235,
+          "description": "Abre Información personal (nombre, domicilio, correo).",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "account_data",
+          "x": 0.885,
+          "y": 0.327,
+          "description": "Abre Datos de la cuenta (número de cuenta, alias).",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "security",
+          "x": 0.885,
+          "y": 0.418,
+          "description": "Abre Seguridad (contraseña y celular).",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "legal_info",
+          "x": 0.885,
+          "y": 0.511,
+          "description": "Abre Información legal (términos y condiciones de uso).",
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "card": 4,
+      "title": "Menú principal",
+      "screenName": "main_menu",
+      "screenType": "menu_screen",
+      "subsection": "Menú",
+      "kind": "load",
+      "priority": "Medium",
+      "description": "Menú principal (tab Menú): Perfil, Movimientos, Préstamos, Centro de ayuda y Cerrar sesión.",
+      "buttons": [
+        {
+          "buttonName": "menu_profile",
+          "x": 0.857,
+          "y": 0.24,
+          "description": "Abre el Perfil.",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "menu_movements",
+          "x": 0.857,
+          "y": 0.319,
+          "description": "Abre Movimientos.",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "menu_loans",
+          "x": 0.857,
+          "y": 0.398,
+          "description": "Abre Préstamos.",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "menu_help_center",
+          "x": 0.857,
+          "y": 0.477,
+          "description": "Abre el Centro de ayuda.",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "logout",
+          "x": 0.857,
+          "y": 0.576,
+          "description": "Cierra la sesión ('Cerrar sesión').",
+          "priority": "High"
+        },
+        {
+          "buttonName": "av_tab_home",
+          "x": 0.422,
+          "y": 0.918,
+          "description": "Tab Home de la barra de navegación.",
+          "priority": "Low"
+        },
+        {
+          "buttonName": "av_tab_menu",
+          "x": 0.585,
+          "y": 0.918,
+          "description": "Tab Menú de la barra de navegación.",
+          "priority": "Low"
+        }
+      ]
+    },
+    {
+      "card": 5,
+      "title": "Movimientos",
+      "screenName": "movements_list",
+      "screenType": "list_screen",
+      "subsection": "Movimientos",
+      "kind": "load",
+      "priority": "Medium",
+      "description": "Listado de movimientos al que se llega desde 'Ver todos' o desde el menú.",
+      "buttons": [
+        {
+          "buttonName": "back",
+          "x": 0.106,
+          "y": 0.1,
+          "description": "Vuelve a la pantalla anterior.",
+          "priority": "Low"
+        },
+        {
+          "buttonName": "search_movements",
+          "x": 0.372,
+          "y": 0.175,
+          "description": "Toca el buscador de movimientos ('Buscar').",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "open_filters",
+          "x": 0.732,
+          "y": 0.175,
+          "description": "Abre el bottom sheet de filtros.",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "download_movements",
+          "x": 0.856,
+          "y": 0.175,
+          "description": "Descarga el listado de movimientos.",
+          "priority": "Medium"
+        },
+        {
+          "buttonName": "select_movement",
+          "x": 0.138,
+          "y": 0.259,
+          "description": "Abre el detalle de un movimiento.",
+          "priority": "Medium"
+        }
+      ]
+    }
+  ]
+}

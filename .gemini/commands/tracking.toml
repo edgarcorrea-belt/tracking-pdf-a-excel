@@ -1,0 +1,15 @@
+description = "Arma el Excel de tracking (catálogo con screenshots + tabla AVO - DQD) desde un PDF o imágenes de Figma"
+prompt = """
+Seguí GEMINI.md al pie de la letra (sección "Forma manual", pasos 0 a 8) para armar el Excel de tracking de: {{args}}
+
+Reglas de trabajo:
+0. Si en los datos de arriba te indico nombre del flujo, owner o carpeta de trabajo, usá exactamente esos (en lugar de trabajo_<nombre> y de la carpeta actual).
+1. Si falta alguna librería, instalala con: pip install pillow numpy scipy openpyxl
+2. Corré: python tracking_kit.py detect <archivo> trabajo_<nombre>
+3. ABRÍ Y MIRÁ cada imagen trabajo_<nombre>/sheet*.png con read_file antes de escribir nada. No inventes pantallas ni botones.
+4. Escribí trabajo_<nombre>/spec.json con las reglas de las secciones 2 a 6 (nombres snake_case en inglés, botones = button.clicked, prioridades, solo lo que se ve). tab y section = nombre del flujo (sale del nombre del archivo si no te lo digo); owner = Edgar Correa salvo que te diga otro.
+5. Corré: python tracking_kit.py preview trabajo_<nombre> trabajo_<nombre>/spec.json
+6. ABRÍ Y MIRÁ cada trabajo_<nombre>/preview_sheet*.png. Si algún número no está pegado a su botón, o tapa el texto, o falta un botón, corregí el spec y repetí el paso 5 (máximo 3 veces).
+7. Corré: python tracking_kit.py build trabajo_<nombre> trabajo_<nombre>/spec.json Tracking_<Nombre>.xlsx
+8. Confirmá que dice "regex que no validan su ejemplo: 0" y respondé en una línea con la ruta del Excel, cuántas pantallas y cuántos botones.
+"""
