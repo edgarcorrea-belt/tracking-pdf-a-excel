@@ -1,0 +1,39 @@
+.gemini/commands/tracking.toml
+  s_edfdd58b979750::t_058e91cfb83577 1-15
+COMO_ARMAR_EXCEL_TRACKING.md
+  s_edfdd58b979750::t_86e9e96ece835c 1-983
+GEMINI.md
+  s_edfdd58b979750::t_22e93e262bc5d0 1-983
+ejemplos/ejemplo_spec_navegacion.json
+  s_edfdd58b979750::t_5df4f22a3ba976 1-214
+ejemplos/spec_errores_genericos.json
+  s_edfdd58b979750::t_51e062c95c77b4 1-164
+iniciar_mac_linux.sh
+  s_edfdd58b979750::t_acf39ee91eab6d 1-13
+iniciar_windows.bat
+  s_edfdd58b979750::t_813c27614f7f19 1-9
+pdf_a_excel.py
+  s_edfdd58b979750::t_b1bc31351f0f57 1-45
+pipeline.py
+  s_edfdd58b979750::t_31141f92c61553 1-257
+requirements.txt
+  s_edfdd58b979750::t_a15c2af432257e 1-7
+tracking_kit.py
+  s_edfdd58b979750::t_a25ed8bd441dad 1-469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3edfe1e2fd6bf9c1c7a6cd3669f1f35a223dc08c",
+  "prompts": {},
+  "sessions": {
+    "s_edfdd58b979750": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "035190d9-2c00-4798-b1fe-8e003d7654ac",
+        "model": "unknown"
+      },
+      "human_author": "edgarcorrea-belt <edgar.correa@pedidosya.com>"
+    }
+  }
+}
